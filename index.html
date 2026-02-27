@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Renovación Oficial 💖</title>
+<link rel="stylesheet" href="estilos.css">
+
+<!-- Animaciones -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+<!-- Confeti -->
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+<!-- PDF -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</head>
+
+<body>
+
+<div class="corazones"></div>
+
+<div class="contador-amor">
+    <h3>Desde que comenzó nuestra historia 💕</h3>
+    <p id="contador"></p>
+    <p id="vigencia"></p>
+</div>
+
+<div class="card login animate__animated animate__fadeIn">
+    <h2>Sistema Oficial de Renovación</h2>
+    <input type="text" id="nombre" placeholder="Nombre completo">
+    <input type="password" id="password" placeholder="Fecha especial (solo números)">
+    <button onclick="login()">Ingresar</button>
+</div>
+
+<div id="app" class="hidden animate__animated animate__fadeIn">
+    <h2>Bienvenida Señorita Vanessa 💖</h2>
+
+    <div class="menu">
+        <button onclick="renovar()">Renovar Licencia</button>
+        <button onclick="verContrato()">Ver contrato original</button>
+        <button onclick="verCarta()">Carta 💌</button>
+        <button onclick="verClausulas()" class="ghost">Ver cláusulas</button>
+    </div>
+
+    <div id="contenido"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
